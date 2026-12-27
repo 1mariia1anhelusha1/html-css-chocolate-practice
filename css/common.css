@@ -1,11 +1,12 @@
 /* Global styles */
+
 body {
-  font-family: 'Montserrat', sans-serif;
+  font-family: Montserrat, sans-serif;
   font-size: 14px;
   line-height: 1.29;
   letter-spacing: -0.02em;
   color: #111;
-  background-color: #fafafa;
+  background: #fafafa;
 }
 ol,
 ul {
@@ -30,8 +31,8 @@ address {
   font-size: 24px;
   line-height: 1.17;
   letter-spacing: -0.03em;
-  text-transform: uppercase;
   text-align: center;
+  text-transform: uppercase;
 }
 .accent {
   color: #fd9222;
@@ -47,11 +48,10 @@ address {
 }
 
 /* Socials */
+
 .socials {
 }
 .socials-item {
-}
-.socials-link {
 }
 .socials-icon {
 }

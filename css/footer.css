@@ -36,6 +36,6 @@
   color: #fff;
 }
 .footer-menu-link:hover,
-.footer-menu-link:focus {
+.footer-menu:focus {
   color: #fd9222;
 }
